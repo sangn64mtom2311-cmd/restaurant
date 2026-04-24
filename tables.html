@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Quản lý bàn - Gourmet AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500&amp;family=Work+Sans:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "text-secondary": "#45515e",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#842500",
+                        "tertiary-fixed": "#ffdbd0",
+                        "brand-blue-sky": "#3daeff",
+                        "primary-500": "#3b82f6",
+                        "on-surface": "#191b24",
+                        "on-secondary-container": "#6f0059",
+                        "surface-pure": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#434655",
+                        "on-primary-fixed-variant": "#003ab1",
+                        "inverse-on-surface": "#f0f0fc",
+                        "tertiary-fixed-dim": "#ffb59e",
+                        "brand-deep": "#17437d",
+                        "secondary": "#a82388",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#dce1ff",
+                        "surface-container": "#ededfa",
+                        "surface-container-highest": "#e1e1ee",
+                        "surface-dark": "#181e25",
+                        "primary-700": "#1d4ed8",
+                        "background": "#faf8ff",
+                        "secondary-fixed": "#ffd8ec",
+                        "surface-bright": "#faf8ff",
+                        "surface-container-low": "#f3f2ff",
+                        "surface": "#faf8ff",
+                        "status-success-bg": "#e8ffea",
+                        "outline-variant": "#c3c5d8",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#0040c1",
+                        "on-secondary-fixed-variant": "#87006c",
+                        "primary-200": "#bfdbfe",
+                        "on-primary": "#ffffff",
+                        "text-primary": "#222222",
+                        "on-primary-fixed": "#001550",
+                        "primary-600": "#2563eb",
+                        "text-dark": "#18181b",
+                        "surface-variant": "#e1e1ee",
+                        "text-tertiary": "#8e8e93",
+                        "secondary-fixed-dim": "#ffaddf",
+                        "border-standard": "#e5e7eb",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#1456f0",
+                        "surface-container-high": "#e7e7f4",
+                        "tertiary": "#902900",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#b93700",
+                        "inverse-primary": "#b6c4ff",
+                        "secondary-container": "#fd6ed2",
+                        "on-background": "#191b24",
+                        "text-muted": "#5f5f5f",
+                        "on-tertiary-fixed": "#3a0b00",
+                        "on-primary-container": "#dee2ff",
+                        "surface-tint": "#004ee7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#ffdcd2",
+                        "surface-muted": "#f0f0f0",
+                        "border-light": "#f2f3f5",
+                        "surface-dim": "#d9d9e6",
+                        "inverse-surface": "#2e3039",
+                        "outline": "#737687",
+                        "glass-white": "hsla(0, 0%, 100%, 0.4)",
+                        "on-secondary-fixed": "#3b002e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "xl": "64px",
+                        "hero": "80px",
+                        "micro": "4px",
+                        "sm": "16px",
+                        "lg": "40px",
+                        "md": "24px",
+                        "xs": "8px"
+                    },
+                    "fontFamily": {
+                        "card-title": ["Manrope"],
+                        "section-heading": ["Manrope"],
+                        "button-small": ["Inter"],
+                        "sub-heading": ["Plus Jakarta Sans"],
+                        "display-hero": ["Manrope"],
+                        "feature-label": ["Plus Jakarta Sans"],
+                        "body-large": ["Inter"],
+                        "nav-link": ["Inter"],
+                        "body-standard": ["Inter"],
+                        "micro-data": ["Work Sans"],
+                        "caption": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "card-title": ["28px", { "lineHeight": "1.71", "fontWeight": "600" }],
+                        "section-heading": ["31px", { "lineHeight": "1.50", "fontWeight": "600" }],
+                        "button-small": ["13px", { "lineHeight": "1.50", "fontWeight": "600" }],
+                        "sub-heading": ["24px", { "lineHeight": "1.50", "fontWeight": "500" }],
+                        "display-hero": ["80px", { "lineHeight": "1.10", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+                        "feature-label": ["18px", { "lineHeight": "1.50", "fontWeight": "500" }],
+                        "body-large": ["20px", { "lineHeight": "1.50", "fontWeight": "500" }],
+                        "nav-link": ["14px", { "lineHeight": "1.50", "fontWeight": "500" }],
+                        "body-standard": ["16px", { "lineHeight": "1.50", "fontWeight": "400" }],
+                        "micro-data": ["10px", { "lineHeight": "1.50", "fontWeight": "500" }],
+                        "caption": ["13px", { "lineHeight": "1.70", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background flex h-screen overflow-hidden antialiased selection:bg-primary-200 selection:text-primary-700">
+<!-- SideNavBar (Web) -->
+<nav class="hidden md:flex bg-white dark:bg-gray-900 h-screen w-72 fixed left-0 top-0 border-r border-r border-gray-100 dark:border-gray-800 shadow-[0px_0px_22.5px_rgba(0,0,0,0.02)] flex-col p-4 gap-2 z-50">
+<div class="mb-8 px-4 py-2">
+<h1 class="text-lg font-bold text-gray-900 dark:text-white font-card-title text-card-title">Nhà hàng Cao cấp</h1>
+<p class="font-caption text-caption text-text-secondary">Hệ thống quản lý AI</p>
+</div>
+<div class="flex-1 overflow-y-auto flex flex-col gap-2">
+<a class="flex items-center px-4 py-3 rounded-xl font-nav-link text-nav-link text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 hover:translate-x-1 group" href="index.html">
+<span class="material-symbols-outlined mr-3 text-text-secondary group-hover:text-text-primary transition-colors" data-icon="dashboard">dashboard</span>
+                Bảng điều khiển
+            </a>
+<a class="flex items-center px-4 py-3 rounded-xl font-nav-link text-nav-link bg-gray-50 dark:bg-gray-800/50 text-blue-600 dark:text-blue-400 group" href="tables.html">
+<span class="material-symbols-outlined mr-3 text-primary-600 transition-colors" data-icon="table_restaurant" style="font-variation-settings: 'FILL' 1;">table_restaurant</span>
+                Quản lý bàn
+            </a>
+<a class="flex items-center px-4 py-3 rounded-xl font-nav-link text-nav-link text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 hover:translate-x-1 group" href="menu.html">
+<span class="material-symbols-outlined mr-3 text-text-secondary group-hover:text-text-primary transition-colors" data-icon="restaurant_menu">restaurant_menu</span>
+                Thực đơn
+            </a>
+<a class="flex items-center px-4 py-3 rounded-xl font-nav-link text-nav-link text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 hover:translate-x-1 group" href="customers.html">
+<span class="material-symbols-outlined mr-3 text-text-secondary group-hover:text-text-primary transition-colors" data-icon="group">group</span>
+                Khách hàng
+            </a>
+<a class="flex items-center px-4 py-3 rounded-xl font-nav-link text-nav-link text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 hover:translate-x-1 group" href="booking.html">
+<span class="material-symbols-outlined mr-3 text-text-secondary group-hover:text-text-primary transition-colors" data-icon="event_seat">event_seat</span>
+                Đặt bàn
+            </a>
+<a class="flex items-center px-4 py-3 rounded-xl font-nav-link text-nav-link text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 hover:translate-x-1 group" href="orders.html">
+<span class="material-symbols-outlined mr-3 text-text-secondary group-hover:text-text-primary transition-colors" data-icon="receipt_long">receipt_long</span>
+                Đơn hàng
+            </a>
+<a class="flex items-center px-4 py-3 rounded-xl font-nav-link text-nav-link text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 hover:translate-x-1 group" href="reports.html">
+<span class="material-symbols-outlined mr-3 text-text-secondary group-hover:text-text-primary transition-colors" data-icon="bar_chart">bar_chart</span>
+                Báo cáo
+            </a>
+<a class="flex items-center px-4 py-3 rounded-xl font-nav-link text-nav-link text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 hover:translate-x-1 group" href="ai-suggestions.html">
+<span class="material-symbols-outlined mr-3 text-text-secondary group-hover:text-text-primary transition-colors" data-icon="psychology_alt">psychology_alt</span>
+                Gợi ý AI
+            </a>
+</div>
+<div class="mt-auto flex flex-col gap-2 border-t border-border-light pt-4">
+<button class="w-full bg-surface-dark text-white rounded-lg py-3 px-4 font-button-small text-button-small hover:bg-inverse-surface transition-colors">Nâng cấp Premium</button>
+<div class="flex flex-col gap-1 mt-2">
+<a class="flex items-center px-4 py-2 rounded-xl font-nav-link text-nav-link text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 hover:translate-x-1 group" href="#">
+<span class="material-symbols-outlined mr-3 text-text-secondary group-hover:text-text-primary transition-colors text-sm" data-icon="help">help</span>
+                    Trợ giúp
+                </a>
+<a class="flex items-center px-4 py-2 rounded-xl font-nav-link text-nav-link text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 hover:translate-x-1 group" href="#">
+<span class="material-symbols-outlined mr-3 text-text-secondary group-hover:text-text-primary transition-colors text-sm" data-icon="logout">logout</span>
+                    Đăng xuất
+                </a>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col md:ml-72 min-w-0 bg-background h-screen overflow-y-auto">
+<!-- TopNavBar (Mobile mainly, but acts as header here) -->
+<header class="bg-white/80 dark:bg-gray-900/80 backdrop-blur-md flex justify-between items-center w-full px-6 py-3 border-b border-gray-100 dark:border-gray-800 shadow-[0px_4px_6px_rgba(0,0,0,0.04)] docked full-width top-0 sticky z-40">
+<div class="flex items-center gap-4">
+<button class="md:hidden p-2 text-text-secondary hover:text-text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="font-manrope antialiased text-xl font-black tracking-tight text-gray-900 dark:text-white md:hidden">Gourmet AI</div>
+<div class="hidden md:block relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-text-tertiary text-sm" data-icon="search">search</span>
+<input class="pl-9 pr-4 py-2 bg-surface-muted border-none rounded-full font-body-standard text-body-standard text-text-primary focus:ring-2 focus:ring-primary-500/20 focus:bg-white transition-all w-64" placeholder="Tìm kiếm bàn..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors active:scale-95 duration-200 rounded-full flex items-center justify-center relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="p-2 text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors active:scale-95 duration-200 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="p-2 text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors active:scale-95 duration-200 rounded-full flex items-center justify-center ml-2">
+<div class="w-8 h-8 rounded-full bg-gradient-to-tr from-primary-500 to-secondary-container flex items-center justify-center text-white font-medium text-sm">
+                        AD
+                    </div>
+</button>
+</div>
+</header>
+<!-- Page Content -->
+<div class="p-6 md:p-8 xl:p-12 max-w-[1400px] mx-auto w-full flex flex-col gap-6">
+<!-- Header Section -->
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-2">
+<div>
+<h2 class="font-section-heading text-section-heading text-on-surface">Quản lý bàn</h2>
+<p class="font-body-standard text-body-standard text-text-secondary mt-1">Danh sách bàn và trạng thái phục vụ hiện tại.</p>
+</div>
+<button class="bg-surface-dark text-white hover:bg-inverse-surface transition-colors px-6 py-2.5 rounded-full font-button-small text-button-small flex items-center gap-2 shadow-[0px_4px_6px_rgba(0,0,0,0.04)] hover:shadow-md active:scale-95">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+                    Thêm bàn mới
+                </button>
+</div>
+<!-- Table Card -->
+<div class="bg-white rounded-xl shadow-[0px_4px_6px_rgba(0,0,0,0.04)] border border-border-standard overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-lowest border-b border-border-standard">
+<th class="py-4 px-6 font-feature-label text-feature-label text-text-secondary w-1/4">Tên bàn</th>
+<th class="py-4 px-6 font-feature-label text-feature-label text-text-secondary w-1/4">Sức chứa</th>
+<th class="py-4 px-6 font-feature-label text-feature-label text-text-secondary w-1/4">Trạng thái</th>
+<th class="py-4 px-6 font-feature-label text-feature-label text-text-secondary text-right w-1/4">Thao tác</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-light">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 px-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed/50 flex items-center justify-center text-primary-700">
+<span class="material-symbols-outlined text-sm" data-icon="table_restaurant">table_restaurant</span>
+</div>
+<span class="font-body-large text-body-large text-on-surface">Bàn VIP 1</span>
+</div>
+</td>
+<td class="py-4 px-6 font-body-standard text-body-standard text-text-secondary">6 người</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-status-success-bg text-tertiary-container border border-status-success-bg/20">
+                                        Đang phục vụ
+                                    </span>
+</td>
+<td class="py-4 px-6 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors" title="Sửa">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="p-2 text-text-secondary hover:text-error hover:bg-error-container/50 rounded-lg transition-colors" title="Xóa">
+<span class="material-symbols-outlined text-[20px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 px-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-variant flex items-center justify-center text-text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="table_bar">table_bar</span>
+</div>
+<span class="font-body-large text-body-large text-on-surface">Bàn T1-02</span>
+</div>
+</td>
+<td class="py-4 px-6 font-body-standard text-body-standard text-text-secondary">2 người</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-surface-variant text-text-secondary">
+                                        Trống
+                                    </span>
+</td>
+<td class="py-4 px-6 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors" title="Sửa">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="p-2 text-text-secondary hover:text-error hover:bg-error-container/50 rounded-lg transition-colors" title="Xóa">
+<span class="material-symbols-outlined text-[20px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 px-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="event_seat">event_seat</span>
+</div>
+<span class="font-body-large text-body-large text-on-surface">Bàn Ngoài trời A</span>
+</div>
+</td>
+<td class="py-4 px-6 font-body-standard text-body-standard text-text-secondary">4 người</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-secondary-fixed-dim text-on-secondary-container">
+                                        Đã đặt
+                                    </span>
+</td>
+<td class="py-4 px-6 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors" title="Sửa">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="p-2 text-text-secondary hover:text-error hover:bg-error-container/50 rounded-lg transition-colors" title="Xóa">
+<span class="material-symbols-outlined text-[20px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 px-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-variant flex items-center justify-center text-text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="table_restaurant">table_restaurant</span>
+</div>
+<span class="font-body-large text-body-large text-on-surface">Bàn T1-05</span>
+</div>
+</td>
+<td class="py-4 px-6 font-body-standard text-body-standard text-text-secondary">8 người</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-surface-variant text-text-secondary">
+                                        Trống
+                                    </span>
+</td>
+<td class="py-4 px-6 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors" title="Sửa">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="p-2 text-text-secondary hover:text-error hover:bg-error-container/50 rounded-lg transition-colors" title="Xóa">
+<span class="material-symbols-outlined text-[20px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination (Optional visual only) -->
+<div class="border-t border-border-standard px-6 py-4 flex items-center justify-between bg-surface-container-lowest">
+<span class="font-caption text-caption text-text-tertiary">Hiển thị 1-4 trên 24 bàn</span>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg border border-border-standard text-text-secondary hover:bg-surface-variant disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-primary-50 text-primary-700 font-medium text-sm">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg border border-border-standard text-text-secondary hover:bg-surface-variant text-sm">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg border border-border-standard text-text-secondary hover:bg-surface-variant text-sm">3</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg border border-border-standard text-text-secondary hover:bg-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
